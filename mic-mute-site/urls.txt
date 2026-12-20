@@ -1,0 +1,11 @@
+https://rul-apps.github.io/mic-mute-site/
+https://rul-apps.github.io/mic-mute-site/es/
+https://rul-apps.github.io/mic-mute-site/pt-br/
+https://rul-apps.github.io/mic-mute-site/fr/
+https://rul-apps.github.io/mic-mute-site/de/
+https://rul-apps.github.io/mic-mute-site/ja/
+https://rul-apps.github.io/mic-mute-site/ru/
+https://rul-apps.github.io/mic-mute-site/ar/
+https://rul-apps.github.io/mic-mute-site/privacy.html
+https://rul-apps.github.io/mic-mute-site/llms.txt
+https://rul-apps.github.io/mic-mute-site/sitemap.xml

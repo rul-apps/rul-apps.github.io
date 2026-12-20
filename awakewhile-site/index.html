@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AwakeWhile – Keep your PC awake only while a download, render or app runs (Windows 10/11)</title>
+<meta name="description" content="Stops Windows from sleeping while your download, render or chosen app is still running, then lets the PC sleep or shuts it down with a 60-second warning. Timers, set hours, hotkey, tray icon. Under 1 MB, offline.">
+<link rel="canonical" href="https://rul-apps.github.io/awakewhile-site/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AwakeWhile – Keep your PC awake only while a download, render or app runs (Windows 10/11)">
+<meta property="og:description" content="Stops Windows from sleeping while your download, render or chosen app is still running, then lets the PC sleep or shuts it down with a 60-second warning. Timers, set hours, hotkey, tray icon. Under 1 MB, offline.">
+<meta property="og:url" content="https://rul-apps.github.io/awakewhile-site/">
+<meta property="og:image" content="https://rul-apps.github.io/awakewhile-site/img/og.png">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/awakewhile-site/img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/awakewhile-site/img/icon-192.png">
+<style>:root{--b:#0067c0;--bg:#fff;--fg:#1b1b1b;--mut:#5a5a5a;--line:#e3e3e3}
+*{box-sizing:border-box}body{font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans","Noto Sans Arabic","Noto Sans Hebrew",Tahoma,sans-serif;max-width:860px;margin:0 auto;padding:16px 20px 40px;line-height:1.65;color:var(--fg);background:var(--bg)}
+h1{font-size:2rem;line-height:1.25;margin:.4em 0;color:var(--b)}h2{margin-top:2em;color:var(--b);border-bottom:1px solid var(--line);padding-bottom:.2em}
+h3{display:inline;font-size:1.05rem;margin:0}header img{border-radius:22%}.lead{font-size:1.15rem}
+.price,.note{color:var(--mut);font-size:.95rem}.badge img{display:block;margin:16px 0 4px}
+.langs{font-size:.9rem;color:var(--mut);padding:6px 0;border-bottom:1px solid var(--line)}footer .langs{border:0}
+code,kbd{font-family:Consolas,"Cascadia Mono",monospace;background:#f2f4f7;border-radius:4px;padding:1px 5px;unicode-bidi:isolate}
+kbd{border:1px solid #c9ced6;border-bottom-width:2px}
+table{border-collapse:collapse;width:100%;font-size:1.02rem}th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}th{background:#f5f8fc}
+td:last-child{color:var(--mut);font-size:.9rem}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer}details p{margin:.5em 0 0}
+.shot{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:12px}
+.cta{margin-top:2em}footer{margin-top:3em;border-top:1px solid var(--line);font-size:.92rem}
+a{color:var(--b)}
+@media (max-width:600px){h1{font-size:1.55rem}td,th{padding:6px}}
+.soon{display:inline-block;margin:16px 0 4px;padding:12px 22px;border-radius:8px;background:#1b1b1b;color:#fff;font-weight:600;text-decoration:none}
+.pill{display:inline-block;padding:2px 10px;border-radius:12px;background:#d13438;color:#fff;font-weight:600}
+.pill.live{background:#107c41}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://rul-apps.github.io/awakewhile-site/#page",
+   "url": "https://rul-apps.github.io/awakewhile-site/",
+   "name": "AwakeWhile – Keep your PC awake only while a download, render or app runs (Windows 10/11)",
+   "description": "Stops Windows from sleeping while your download, render or chosen app is still running, then lets the PC sleep or shuts it down with a 60-second warning. Timers, set hours, hotkey, tray icon. Under 1 MB, offline.",
+   "inLanguage": "en",
+   "dateModified": "2026-12-19",
+   "about": {
+    "@id": "https://rul-apps.github.io/awakewhile-site/#app"
+   },
+   "mainEntity": {
+    "@id": "https://rul-apps.github.io/awakewhile-site/#app"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://rul-apps.github.io/awakewhile-site/#app",
+   "name": "AwakeWhile",
+   "description": "Stops Windows from sleeping while your download, render or chosen app is still running, then lets the PC sleep or shuts it down with a 60-second warning. Timers, set hours, hotkey, tray icon. Under 1 MB, offline.",
+   "url": "https://rul-apps.github.io/awakewhile-site/",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Keep-awake and sleep prevention utility",
+   "operatingSystem": "Windows 10 (version 1903 or later), Windows 11",
+   "processorRequirements": "x64",
+   "softwareVersion": "1.0.0.0",
+   "inLanguage": [
+    "en"
+   ],
+   "featureList": [
+    "Awake while apps are open – type app names or pick from the running apps.",
+    "Awake while downloading – stays on while the download speed is above your limit.",
+    "Awake while rendering – stays on while the CPU or graphics card is busier than your limit.",
+    "After the job – let Windows sleep as usual, put the PC to sleep, or shut it down, always with a 60-second cancel warning.",
+    "One-click keep awake – until you turn it off, for 30 minutes, 1 hour, 2 hours, or until a time.",
+    "Set hours – stay awake on the days and hours you pick.",
+    "Screen on or off – keep the screen on too, or only keep the PC running.",
+    "Hotkey and tray icon – Ctrl+Alt+W by default; the icon shows off, watching, busy and awake.",
+    "Stay available – optional 1-pixel mouse nudge after a minute away, for chat apps that go idle.",
+    "Tiny and private – under 1 MB, no account, no ads, no telemetry, never changes your power plan."
+   ],
+   "image": "https://rul-apps.github.io/awakewhile-site/img/icon-512.png",
+   "screenshot": [
+    "https://rul-apps.github.io/awakewhile-site/img/awake-while.png",
+    "https://rul-apps.github.io/awakewhile-site/img/job-finished.png",
+    "https://rul-apps.github.io/awakewhile-site/img/timers.png"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "rul"
+   },
+   "sameAs": [
+    "https://apps.microsoft.com/detail/9N5VM0RJD151"
+   ],
+   "installUrl": "https://apps.microsoft.com/detail/9N5VM0RJD151",
+   "downloadUrl": "https://apps.microsoft.com/detail/9N5VM0RJD151",
+   "offers": {
+    "@type": "Offer",
+    "price": "1.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://apps.microsoft.com/detail/9N5VM0RJD151",
+    "seller": {
+     "@type": "Organization",
+     "name": "Microsoft Store"
+    }
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rul-apps.github.io/awakewhile-site/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I stop my PC from sleeping during a download?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Open AwakeWhile, tick \"A download is running\", set a speed (200 KB/s works for most downloads) and press Start watching. The PC stays awake while the download is moving and can sleep again once it stops."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it shut down my PC when a render or download finishes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Set \"then\" to \"shut down the PC\" or \"put the PC to sleep\". When the job has been quiet for the minutes you choose, a warning counts down 60 seconds, and you can cancel it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it change my power plan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It uses the keep-awake request that Windows gives every app. When you turn it off or close it, everything is exactly as before."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it keep Teams or Slack showing me as available?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is an optional 1-pixel mouse nudge that runs after you have been away for a minute. It is off by default. Check your workplace rules before using it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it collect any data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It never sends anything over the internet and has no account, ads or telemetry. Settings stay in a small file on your PC."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+<img src="/awakewhile-site/img/icon-192.png" width="96" height="96" alt="AwakeWhile">
+<h1>Keep your PC awake only while your job runs</h1>
+<p class="lead"><b>AwakeWhile</b> is a small Windows 10/11 tray app that keeps your PC awake <i>only while your job runs</i>: while apps you pick are open, while a download is moving, or while the CPU or graphics card is busy. When the job ends, Windows can sleep again, or AwakeWhile puts the PC to sleep or shuts it down for you.</p>
+<a class="soon" href="https://apps.microsoft.com/detail/9N5VM0RJD151" rel="noopener">Get it from the Microsoft Store</a>
+<p class="price">US$1.99 one-time purchase in the Microsoft Store (local prices set by Microsoft). Windows 10 (1903 or later) and Windows 11, x64.</p>
+</header>
+<main>
+<section><h2>How it works</h2><ol>
+<li>Pick what the PC should wait for: an app (Blender, OBS, Steam…), a download faster than a speed you set, or a busy CPU or graphics card.</li>
+<li>Press <b>Start watching</b>. While the job runs, AwakeWhile holds Windows' own keep-awake request, so the PC and, if you want, the screen stay on.</li>
+<li>When the job has been quiet for the minutes you choose, AwakeWhile lets Windows sleep as usual, or sleeps or shuts down the PC after a 60-second warning you can cancel.</li>
+</ol>
+<img class="shot" src="/awakewhile-site/img/awake-while.png" width="960" height="540" loading="lazy" alt="AwakeWhile staying awake because Blender is open">
+<img class="shot" src="/awakewhile-site/img/job-finished.png" width="960" height="540" loading="lazy" alt="A 60-second warning before AwakeWhile puts the PC to sleep after the job">
+<img class="shot" src="/awakewhile-site/img/timers.png" width="960" height="540" loading="lazy" alt="AwakeWhile kept awake for 90 minutes with a timer">
+</section>
+<section><h2>Features</h2><ul>
+<li><b>Awake while apps are open</b> – type app names or pick from the running apps.</li>
+<li><b>Awake while downloading</b> – stays on while the download speed is above your limit.</li>
+<li><b>Awake while rendering</b> – stays on while the CPU or graphics card is busier than your limit.</li>
+<li><b>After the job</b> – let Windows sleep as usual, put the PC to sleep, or shut it down, always with a 60-second cancel warning.</li>
+<li><b>One-click keep awake</b> – until you turn it off, for 30 minutes, 1 hour, 2 hours, or until a time.</li>
+<li><b>Set hours</b> – stay awake on the days and hours you pick.</li>
+<li><b>Screen on or off</b> – keep the screen on too, or only keep the PC running.</li>
+<li><b>Hotkey and tray icon</b> – Ctrl+Alt+W by default; the icon shows off, watching, busy and awake.</li>
+<li><b>Stay available</b> – optional 1-pixel mouse nudge after a minute away, for chat apps that go idle.</li>
+<li><b>Tiny and private</b> – under 1 MB, no account, no ads, no telemetry, never changes your power plan.</li>
+</ul></section>
+<section><h2>Limitations</h2><ul>
+<li>Windows only (Windows 10 version 1903 or later and Windows 11, x64).</li>
+<li>It cannot stop sleep that you start yourself (closing a laptop lid, pressing the power button or choosing Sleep).</li>
+<li>Company policies on work PCs can override keep-awake requests.</li>
+<li>Graphics card load is read from Windows performance counters; on some older systems only the CPU is checked.</li>
+<li>The interface is in English.</li>
+</ul></section>
+<section id="faq"><h2>Frequently asked questions</h2>
+<details open><summary><h3>How do I stop my PC from sleeping during a download?</h3></summary><p>Open AwakeWhile, tick &quot;A download is running&quot;, set a speed (200 KB/s works for most downloads) and press Start watching. The PC stays awake while the download is moving and can sleep again once it stops.</p></details>
+<details open><summary><h3>Can it shut down my PC when a render or download finishes?</h3></summary><p>Yes. Set &quot;then&quot; to &quot;shut down the PC&quot; or &quot;put the PC to sleep&quot;. When the job has been quiet for the minutes you choose, a warning counts down 60 seconds, and you can cancel it.</p></details>
+<details open><summary><h3>Does it change my power plan?</h3></summary><p>No. It uses the keep-awake request that Windows gives every app. When you turn it off or close it, everything is exactly as before.</p></details>
+<details open><summary><h3>Can it keep Teams or Slack showing me as available?</h3></summary><p>There is an optional 1-pixel mouse nudge that runs after you have been away for a minute. It is off by default. Check your workplace rules before using it.</p></details>
+<details open><summary><h3>Does it collect any data?</h3></summary><p>No. It never sends anything over the internet and has no account, ads or telemetry. Settings stay in a small file on your PC.</p></details>
+</section>
+<section class="cta"><a class="soon" href="https://apps.microsoft.com/detail/9N5VM0RJD151" rel="noopener">Get it from the Microsoft Store</a></section>
+</main>
+<footer>
+<p><a href="/awakewhile-site/privacy.html">Privacy policy</a> · Support: <a href="mailto:hibarikyoya964@gmail.com">hibarikyoya964@gmail.com</a> · <a href="/awakewhile-site/llms.txt">llms.txt</a> · <a href="https://rul-apps.github.io/">More apps</a></p>
+</footer>
+</body>
+</html>

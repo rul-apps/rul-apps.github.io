@@ -1,0 +1,4 @@
+https://rul-apps.github.io/awakewhile-site/
+https://rul-apps.github.io/awakewhile-site/privacy.html
+https://rul-apps.github.io/awakewhile-site/llms.txt
+https://rul-apps.github.io/awakewhile-site/sitemap.xml

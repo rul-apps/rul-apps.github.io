@@ -1,0 +1,12 @@
+https://rul-apps.github.io/layout-fixer-site/
+https://rul-apps.github.io/layout-fixer-site/ar/
+https://rul-apps.github.io/layout-fixer-site/ru/
+https://rul-apps.github.io/layout-fixer-site/uk/
+https://rul-apps.github.io/layout-fixer-site/he/
+https://rul-apps.github.io/layout-fixer-site/fa/
+https://rul-apps.github.io/layout-fixer-site/tr/
+https://rul-apps.github.io/layout-fixer-site/el/
+https://rul-apps.github.io/layout-fixer-site/ckb/
+https://rul-apps.github.io/layout-fixer-site/privacy.html
+https://rul-apps.github.io/layout-fixer-site/llms.txt
+https://rul-apps.github.io/layout-fixer-site/sitemap.xml

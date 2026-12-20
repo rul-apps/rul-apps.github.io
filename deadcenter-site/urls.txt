@@ -1,0 +1,4 @@
+https://rul-apps.github.io/deadcenter-site/
+https://rul-apps.github.io/deadcenter-site/privacy.html
+https://rul-apps.github.io/deadcenter-site/llms.txt
+https://rul-apps.github.io/deadcenter-site/sitemap.xml
