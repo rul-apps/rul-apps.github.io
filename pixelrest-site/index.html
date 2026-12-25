@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelRest – OLED burn-in protection for Windows: dim the taskbar, black out unused screens</title>
+<meta name="description" content="Protects OLED laptops and monitors from burn-in on Windows 10/11. Dims the taskbar and fixed areas when the mouse is away and turns screens you are not using true black, each on its own timer. Any brand. Under 1 MB, offline.">
+<link rel="canonical" href="https://rul-apps.github.io/pixelrest-site/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PixelRest – OLED burn-in protection for Windows: dim the taskbar, black out unused screens">
+<meta property="og:description" content="Protects OLED laptops and monitors from burn-in on Windows 10/11. Dims the taskbar and fixed areas when the mouse is away and turns screens you are not using true black, each on its own timer. Any brand. Under 1 MB, offline.">
+<meta property="og:url" content="https://rul-apps.github.io/pixelrest-site/">
+<meta property="og:image" content="https://rul-apps.github.io/pixelrest-site/img/og.png">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/pixelrest-site/img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/pixelrest-site/img/icon-192.png">
+<style>:root{--b:#0067c0;--bg:#fff;--fg:#1b1b1b;--mut:#5a5a5a;--line:#e3e3e3}
+*{box-sizing:border-box}body{font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans","Noto Sans Arabic","Noto Sans Hebrew",Tahoma,sans-serif;max-width:860px;margin:0 auto;padding:16px 20px 40px;line-height:1.65;color:var(--fg);background:var(--bg)}
+h1{font-size:2rem;line-height:1.25;margin:.4em 0;color:var(--b)}h2{margin-top:2em;color:var(--b);border-bottom:1px solid var(--line);padding-bottom:.2em}
+h3{display:inline;font-size:1.05rem;margin:0}header img{border-radius:22%}.lead{font-size:1.15rem}
+.price,.note{color:var(--mut);font-size:.95rem}.badge img{display:block;margin:16px 0 4px}
+.langs{font-size:.9rem;color:var(--mut);padding:6px 0;border-bottom:1px solid var(--line)}footer .langs{border:0}
+code,kbd{font-family:Consolas,"Cascadia Mono",monospace;background:#f2f4f7;border-radius:4px;padding:1px 5px;unicode-bidi:isolate}
+kbd{border:1px solid #c9ced6;border-bottom-width:2px}
+table{border-collapse:collapse;width:100%;font-size:1.02rem}th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}th{background:#f5f8fc}
+td:last-child{color:var(--mut);font-size:.9rem}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer}details p{margin:.5em 0 0}
+.shot{max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;margin-top:12px}
+.cta{margin-top:2em}footer{margin-top:3em;border-top:1px solid var(--line);font-size:.92rem}
+a{color:var(--b)}
+@media (max-width:600px){h1{font-size:1.55rem}td,th{padding:6px}}
+.soon{display:inline-block;margin:16px 0 4px;padding:12px 22px;border-radius:8px;background:#1b1b1b;color:#fff;font-weight:600;text-decoration:none}
+.pill{display:inline-block;padding:2px 10px;border-radius:12px;background:#d13438;color:#fff;font-weight:600}
+.pill.live{background:#107c41}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://rul-apps.github.io/pixelrest-site/#page",
+   "url": "https://rul-apps.github.io/pixelrest-site/",
+   "name": "PixelRest – OLED burn-in protection for Windows: dim the taskbar, black out unused screens",
+   "description": "Protects OLED laptops and monitors from burn-in on Windows 10/11. Dims the taskbar and fixed areas when the mouse is away and turns screens you are not using true black, each on its own timer. Any brand. Under 1 MB, offline.",
+   "inLanguage": "en",
+   "dateModified": "2026-12-25",
+   "about": {
+    "@id": "https://rul-apps.github.io/pixelrest-site/#app"
+   },
+   "mainEntity": {
+    "@id": "https://rul-apps.github.io/pixelrest-site/#app"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://rul-apps.github.io/pixelrest-site/#app",
+   "name": "PixelRest",
+   "description": "Protects OLED laptops and monitors from burn-in on Windows 10/11. Dims the taskbar and fixed areas when the mouse is away and turns screens you are not using true black, each on its own timer. Any brand. Under 1 MB, offline.",
+   "url": "https://rul-apps.github.io/pixelrest-site/",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "OLED burn-in protection utility",
+   "operatingSystem": "Windows 10 (version 1903 or later), Windows 11",
+   "processorRequirements": "x64",
+   "softwareVersion": "1.0.0.0",
+   "inLanguage": [
+    "en"
+   ],
+   "featureList": [
+    "Taskbar dimming – fades the taskbar on every screen when the mouse is away, back at once when you point at it.",
+    "Fixed areas – dim any toolbar, sidebar, ticker or game HUD you draw a box around.",
+    "True-black rest – screens you aren't using go true black, each with its own timer (main screen 10 min, others 5 min by default).",
+    "Black out now – Ctrl+Alt+B (changeable) blacks out every screen until you move the mouse or press a key.",
+    "Smart pauses – never blacks out during full-screen games or videos, or while video, a call or music is playing.",
+    "Clicks go through – dimmed parts keep working; nothing is blocked.",
+    "Your choice – how dark (10–100%) and how soon, per part.",
+    "Pause – 30 minutes, 1 hour, 3 hours or until you resume, from the tray.",
+    "Extras – hide desktop icons while you're away; turn on Windows' taskbar auto-hide; start with Windows.",
+    "Tiny and private – under 1 MB, no account, no ads, no telemetry, never changes display, driver or brightness settings."
+   ],
+   "image": "https://rul-apps.github.io/pixelrest-site/img/icon-512.png",
+   "screenshot": [
+    "https://rul-apps.github.io/pixelrest-site/img/hero.png",
+    "https://rul-apps.github.io/pixelrest-site/img/taskbar.png",
+    "https://rul-apps.github.io/pixelrest-site/img/screens.png",
+    "https://rul-apps.github.io/pixelrest-site/img/areas.png",
+    "https://rul-apps.github.io/pixelrest-site/img/settings.png"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "rul"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rul-apps.github.io/pixelrest-site/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I stop the Windows taskbar burning into my OLED screen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Install PixelRest and leave \"Dim the taskbar\" on. The taskbar fades to 25% brightness a few seconds after your mouse leaves it and comes back as soon as you point at it. You can also turn on Windows' taskbar auto-hide from the same window."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can my second monitor go black while I work on the first?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Each screen has its own timer. A screen you haven't moved the mouse onto for the minutes you choose turns true black, and wakes when the mouse comes back."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will it black out my movie or game?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It skips any screen where a full-screen game or video is showing, and it waits while sound or video is playing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on my brand of OLED laptop or monitor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. It works on any Windows screen: ASUS, Lenovo, Dell, HP, MSI, Samsung, LG, Alienware and others. It does not need the maker's own OLED tool."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it collect any data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It never sends anything over the internet and has no account, ads or telemetry. Settings stay in a small file on your PC."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+<img src="/pixelrest-site/img/icon-192.png" width="96" height="96" alt="PixelRest">
+<h1>Protect your OLED screen from burn-in</h1>
+<p class="lead"><b>PixelRest</b> is a small Windows 10/11 tray app that protects OLED screens from burn-in. It dims the taskbar <i>while your mouse isn't on it</i>, dims any other part that never moves, and turns screens you aren't using true black so their pixels switch off and rest. Works on every OLED laptop and monitor brand.</p>
+<span class="soon" aria-disabled="true">Coming soon to the Microsoft Store</span>
+<p class="price">Price: US$2.49 one-time purchase in the Microsoft Store (local prices set by Microsoft). Windows 10 (1903 or later) and Windows 11, x64.<br>The Store link will be added when the app is live.</p>
+</header>
+<main>
+<section><h2>How it works</h2><ol>
+<li>Leave PixelRest running in the tray. A few seconds after your mouse leaves the taskbar, it fades the taskbar down. Point at it and it lights up at once; clicks always go through.</li>
+<li>Draw a box around other parts that never move, like a browser toolbar, a chat sidebar or a game HUD, and PixelRest dims those too.</li>
+<li>Each screen has its own timer. A screen you haven't used for the minutes you choose turns true black. Move the mouse onto it to wake it, or press Ctrl+Alt+B to black out every screen at once.</li>
+</ol>
+<img class="shot" src="/pixelrest-site/img/hero.png" width="960" height="540" loading="lazy" alt="An OLED laptop with the taskbar and browser toolbar dimmed by PixelRest">
+<img class="shot" src="/pixelrest-site/img/taskbar.png" width="960" height="540" loading="lazy" alt="The Windows taskbar before and after PixelRest dims it">
+<img class="shot" src="/pixelrest-site/img/screens.png" width="960" height="540" loading="lazy" alt="A second monitor resting in true black while the first is in use">
+<img class="shot" src="/pixelrest-site/img/areas.png" width="960" height="540" loading="lazy" alt="Fixed areas such as a browser toolbar and chat sidebar dimmed">
+<img class="shot" src="/pixelrest-site/img/settings.png" width="960" height="540" loading="lazy" alt="The PixelRest settings window">
+</section>
+<section><h2>Features</h2><ul>
+<li><b>Taskbar dimming</b> – fades the taskbar on every screen when the mouse is away, back at once when you point at it.</li>
+<li><b>Fixed areas</b> – dim any toolbar, sidebar, ticker or game HUD you draw a box around.</li>
+<li><b>True-black rest</b> – screens you aren't using go true black, each with its own timer (main screen 10 min, others 5 min by default).</li>
+<li><b>Black out now</b> – Ctrl+Alt+B (changeable) blacks out every screen until you move the mouse or press a key.</li>
+<li><b>Smart pauses</b> – never blacks out during full-screen games or videos, or while video, a call or music is playing.</li>
+<li><b>Clicks go through</b> – dimmed parts keep working; nothing is blocked.</li>
+<li><b>Your choice</b> – how dark (10–100%) and how soon, per part.</li>
+<li><b>Pause</b> – 30 minutes, 1 hour, 3 hours or until you resume, from the tray.</li>
+<li><b>Extras</b> – hide desktop icons while you're away; turn on Windows' taskbar auto-hide; start with Windows.</li>
+<li><b>Tiny and private</b> – under 1 MB, no account, no ads, no telemetry, never changes display, driver or brightness settings.</li>
+</ul></section>
+<section><h2>Limitations</h2><ul>
+<li>Windows only (Windows 10 version 1903 or later and Windows 11, x64).</li>
+<li>No app can fully prevent OLED burn-in; lighting static pixels less delays it. Keep your screen's own pixel refresh and pixel shift on.</li>
+<li>Games in exclusive full-screen mode can hide the dim layer; PixelRest pauses itself on full-screen apps anyway.</li>
+<li>It dims by drawing black over the screen; it does not lower the backlight or change brightness.</li>
+<li>The interface is in English.</li>
+</ul></section>
+<section id="faq"><h2>Frequently asked questions</h2>
+<details open><summary><h3>How do I stop the Windows taskbar burning into my OLED screen?</h3></summary><p>Install PixelRest and leave &quot;Dim the taskbar&quot; on. The taskbar fades to 25% brightness a few seconds after your mouse leaves it and comes back as soon as you point at it. You can also turn on Windows&#x27; taskbar auto-hide from the same window.</p></details>
+<details open><summary><h3>Can my second monitor go black while I work on the first?</h3></summary><p>Yes. Each screen has its own timer. A screen you haven&#x27;t moved the mouse onto for the minutes you choose turns true black, and wakes when the mouse comes back.</p></details>
+<details open><summary><h3>Will it black out my movie or game?</h3></summary><p>No. It skips any screen where a full-screen game or video is showing, and it waits while sound or video is playing.</p></details>
+<details open><summary><h3>Does it work on my brand of OLED laptop or monitor?</h3></summary><p>Yes. It works on any Windows screen: ASUS, Lenovo, Dell, HP, MSI, Samsung, LG, Alienware and others. It does not need the maker&#x27;s own OLED tool.</p></details>
+<details open><summary><h3>Does it collect any data?</h3></summary><p>No. It never sends anything over the internet and has no account, ads or telemetry. Settings stay in a small file on your PC.</p></details>
+</section>
+<section class="cta"><span class="soon" aria-disabled="true">Coming soon to the Microsoft Store</span></section>
+</main>
+<footer>
+<p><a href="/pixelrest-site/privacy.html">Privacy policy</a> · Support: <a href="mailto:hibarikyoya964@gmail.com">hibarikyoya964@gmail.com</a> · <a href="/pixelrest-site/llms.txt">llms.txt</a> · <a href="https://rul-apps.github.io/">More apps</a></p>
+</footer>
+</body>
+</html>

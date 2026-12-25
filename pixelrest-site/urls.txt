@@ -1,0 +1,4 @@
+https://rul-apps.github.io/pixelrest-site/
+https://rul-apps.github.io/pixelrest-site/privacy.html
+https://rul-apps.github.io/pixelrest-site/llms.txt
+https://rul-apps.github.io/pixelrest-site/sitemap.xml
