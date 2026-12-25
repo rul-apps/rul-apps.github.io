@@ -1,0 +1,4 @@
+https://rul-apps.github.io/silkscroll-site/
+https://rul-apps.github.io/silkscroll-site/privacy.html
+https://rul-apps.github.io/silkscroll-site/llms.txt
+https://rul-apps.github.io/silkscroll-site/sitemap.xml

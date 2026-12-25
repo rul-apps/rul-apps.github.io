@@ -51,4 +51,5 @@ Sitemap: https://rul-apps.github.io/photoscrub-site/sitemap.xml
 Sitemap: https://rul-apps.github.io/sound-output-switcher-site/sitemap.xml
 Sitemap: https://rul-apps.github.io/deadcenter-site/sitemap.xml
 Sitemap: https://rul-apps.github.io/awakewhile-site/sitemap.xml
+Sitemap: https://rul-apps.github.io/silkscroll-site/sitemap.xml
 Sitemap: https://rul-apps.github.io/sitemap.xml
